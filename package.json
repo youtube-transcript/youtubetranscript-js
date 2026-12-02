@@ -1,0 +1,61 @@
+{
+  "name": "youtubetranscript-net",
+  "version": "0.1.0",
+  "description": "Official TypeScript / JavaScript SDK for the YouTubeTranscript.net API: get YouTube transcripts with timestamps, batches, and your library.",
+  "keywords": [
+    "youtube",
+    "transcript",
+    "captions",
+    "subtitles",
+    "srt",
+    "vtt",
+    "api",
+    "sdk"
+  ],
+  "license": "MIT",
+  "homepage": "https://youtubetranscript.net/docs/api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youtube-transcript/youtubetranscript-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/youtube-transcript/youtubetranscript-js/issues"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "npm run build && node examples/e2e.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
