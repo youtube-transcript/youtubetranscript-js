@@ -1,6 +1,6 @@
 # youtubetranscript-net
 
-TypeScript / JavaScript SDK for the [YouTubeTranscript.net API](https://youtubetranscript.net/docs/api): get YouTube transcripts with timestamps, run batches, and manage your library.
+TypeScript / JavaScript SDK for the [YouTubeTranscript.net API](https://youtubetranscript.net/api): get YouTube transcripts with timestamps, run batches, and manage your library.
 
 - Zero runtime dependencies. Uses the global `fetch` (Node 18+, Bun, Deno).
 - ESM, CommonJS and TypeScript types included.
