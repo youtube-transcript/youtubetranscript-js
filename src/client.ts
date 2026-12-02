@@ -21,7 +21,7 @@ import type {
   VideoInfo,
 } from "./types";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 const USER_AGENT = `youtubetranscript-net-typescript/${VERSION}`;
 const DEFAULT_BASE_URL = "https://api.youtubetranscript.net";
 const MAX_RETRY_AFTER_SECONDS = 60;

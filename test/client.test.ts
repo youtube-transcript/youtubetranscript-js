@@ -120,7 +120,7 @@ describe("构造与头部", () => {
     const call = calls[0]!;
     expect(call.url).toBe("http://api.test/v1/transcript");
     expect(call.headers.authorization).toBe("Bearer ytt_test");
-    expect(call.headers["user-agent"]).toBe("youtubetranscript-net-typescript/0.1.0");
+    expect(call.headers["user-agent"]).toBe("youtubetranscript-net-typescript/0.1.1");
     expect(call.headers.accept).toBe("application/json");
     expect(call.headers["content-type"]).toBe("application/json");
 
